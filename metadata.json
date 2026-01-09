@@ -1,0 +1,7 @@
+{
+  "name": "احكيلي (Ehkeeli)",
+  "description": "تطبيق لتلخيص الكتب والروايات بلهجة مصرية عامية ممتعة، كأنك بتسمع حكاية من صاحبك.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
